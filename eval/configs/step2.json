@@ -1,0 +1,434 @@
+[
+ {
+  "name": "mp_full_r1_s1_a0.5_p0.3_t0.6",
+  "kind": "mp",
+  "r": 1,
+  "scales": [
+   1.0
+  ],
+  "geometry": true,
+  "alpha": 0.5,
+  "rho": 0.3,
+  "tau": 0.6
+ },
+ {
+  "name": "mp_full_r1_s1_a0.5_p0.5_t0.6",
+  "kind": "mp",
+  "r": 1,
+  "scales": [
+   1.0
+  ],
+  "geometry": true,
+  "alpha": 0.5,
+  "rho": 0.5,
+  "tau": 0.6
+ },
+ {
+  "name": "mp_full_r1_s1_a0.5_p0.7_t0.6",
+  "kind": "mp",
+  "r": 1,
+  "scales": [
+   1.0
+  ],
+  "geometry": true,
+  "alpha": 0.5,
+  "rho": 0.7,
+  "tau": 0.6
+ },
+ {
+  "name": "mp_full_r1_s1_a1.0_p0.3_t0.6",
+  "kind": "mp",
+  "r": 1,
+  "scales": [
+   1.0
+  ],
+  "geometry": true,
+  "alpha": 1.0,
+  "rho": 0.3,
+  "tau": 0.6
+ },
+ {
+  "name": "mp_full_r1_s1_a1.0_p0.5_t0.6",
+  "kind": "mp",
+  "r": 1,
+  "scales": [
+   1.0
+  ],
+  "geometry": true,
+  "alpha": 1.0,
+  "rho": 0.5,
+  "tau": 0.6
+ },
+ {
+  "name": "mp_full_r1_s1_a1.0_p0.7_t0.6",
+  "kind": "mp",
+  "r": 1,
+  "scales": [
+   1.0
+  ],
+  "geometry": true,
+  "alpha": 1.0,
+  "rho": 0.7,
+  "tau": 0.6
+ },
+ {
+  "name": "mp_full_r1_s1_a2.0_p0.3_t0.6",
+  "kind": "mp",
+  "r": 1,
+  "scales": [
+   1.0
+  ],
+  "geometry": true,
+  "alpha": 2.0,
+  "rho": 0.3,
+  "tau": 0.6
+ },
+ {
+  "name": "mp_full_r1_s1_a2.0_p0.5_t0.6",
+  "kind": "mp",
+  "r": 1,
+  "scales": [
+   1.0
+  ],
+  "geometry": true,
+  "alpha": 2.0,
+  "rho": 0.5,
+  "tau": 0.6
+ },
+ {
+  "name": "mp_full_r1_s1_a2.0_p0.7_t0.6",
+  "kind": "mp",
+  "r": 1,
+  "scales": [
+   1.0
+  ],
+  "geometry": true,
+  "alpha": 2.0,
+  "rho": 0.7,
+  "tau": 0.6
+ },
+ {
+  "name": "mp_full_r1_s1_a0.5_p0.3_t0.8",
+  "kind": "mp",
+  "r": 1,
+  "scales": [
+   1.0
+  ],
+  "geometry": true,
+  "alpha": 0.5,
+  "rho": 0.3,
+  "tau": 0.8
+ },
+ {
+  "name": "mp_full_r1_s1_a0.5_p0.5_t0.8",
+  "kind": "mp",
+  "r": 1,
+  "scales": [
+   1.0
+  ],
+  "geometry": true,
+  "alpha": 0.5,
+  "rho": 0.5,
+  "tau": 0.8
+ },
+ {
+  "name": "mp_full_r1_s1_a0.5_p0.7_t0.8",
+  "kind": "mp",
+  "r": 1,
+  "scales": [
+   1.0
+  ],
+  "geometry": true,
+  "alpha": 0.5,
+  "rho": 0.7,
+  "tau": 0.8
+ },
+ {
+  "name": "mp_full_r1_s1_a1.0_p0.3_t0.8",
+  "kind": "mp",
+  "r": 1,
+  "scales": [
+   1.0
+  ],
+  "geometry": true,
+  "alpha": 1.0,
+  "rho": 0.3,
+  "tau": 0.8
+ },
+ {
+  "name": "mp_full_r1_s1_a1.0_p0.5_t0.8",
+  "kind": "mp",
+  "r": 1,
+  "scales": [
+   1.0
+  ],
+  "geometry": true,
+  "alpha": 1.0,
+  "rho": 0.5,
+  "tau": 0.8
+ },
+ {
+  "name": "mp_full_r1_s1_a1.0_p0.7_t0.8",
+  "kind": "mp",
+  "r": 1,
+  "scales": [
+   1.0
+  ],
+  "geometry": true,
+  "alpha": 1.0,
+  "rho": 0.7,
+  "tau": 0.8
+ },
+ {
+  "name": "mp_full_r1_s1_a2.0_p0.3_t0.8",
+  "kind": "mp",
+  "r": 1,
+  "scales": [
+   1.0
+  ],
+  "geometry": true,
+  "alpha": 2.0,
+  "rho": 0.3,
+  "tau": 0.8
+ },
+ {
+  "name": "mp_full_r1_s1_a2.0_p0.5_t0.8",
+  "kind": "mp",
+  "r": 1,
+  "scales": [
+   1.0
+  ],
+  "geometry": true,
+  "alpha": 2.0,
+  "rho": 0.5,
+  "tau": 0.8
+ },
+ {
+  "name": "mp_full_r1_s1_a2.0_p0.7_t0.8",
+  "kind": "mp",
+  "r": 1,
+  "scales": [
+   1.0
+  ],
+  "geometry": true,
+  "alpha": 2.0,
+  "rho": 0.7,
+  "tau": 0.8
+ },
+ {
+  "name": "mp_full_r1_s1_a0.5_p0.3_t0.9",
+  "kind": "mp",
+  "r": 1,
+  "scales": [
+   1.0
+  ],
+  "geometry": true,
+  "alpha": 0.5,
+  "rho": 0.3,
+  "tau": 0.9
+ },
+ {
+  "name": "mp_full_r1_s1_a0.5_p0.5_t0.9",
+  "kind": "mp",
+  "r": 1,
+  "scales": [
+   1.0
+  ],
+  "geometry": true,
+  "alpha": 0.5,
+  "rho": 0.5,
+  "tau": 0.9
+ },
+ {
+  "name": "mp_full_r1_s1_a0.5_p0.7_t0.9",
+  "kind": "mp",
+  "r": 1,
+  "scales": [
+   1.0
+  ],
+  "geometry": true,
+  "alpha": 0.5,
+  "rho": 0.7,
+  "tau": 0.9
+ },
+ {
+  "name": "mp_full_r1_s1_a1.0_p0.3_t0.9",
+  "kind": "mp",
+  "r": 1,
+  "scales": [
+   1.0
+  ],
+  "geometry": true,
+  "alpha": 1.0,
+  "rho": 0.3,
+  "tau": 0.9
+ },
+ {
+  "name": "mp_full_r1_s1_a1.0_p0.5_t0.9",
+  "kind": "mp",
+  "r": 1,
+  "scales": [
+   1.0
+  ],
+  "geometry": true,
+  "alpha": 1.0,
+  "rho": 0.5,
+  "tau": 0.9
+ },
+ {
+  "name": "mp_full_r1_s1_a1.0_p0.7_t0.9",
+  "kind": "mp",
+  "r": 1,
+  "scales": [
+   1.0
+  ],
+  "geometry": true,
+  "alpha": 1.0,
+  "rho": 0.7,
+  "tau": 0.9
+ },
+ {
+  "name": "mp_full_r1_s1_a2.0_p0.3_t0.9",
+  "kind": "mp",
+  "r": 1,
+  "scales": [
+   1.0
+  ],
+  "geometry": true,
+  "alpha": 2.0,
+  "rho": 0.3,
+  "tau": 0.9
+ },
+ {
+  "name": "mp_full_r1_s1_a2.0_p0.5_t0.9",
+  "kind": "mp",
+  "r": 1,
+  "scales": [
+   1.0
+  ],
+  "geometry": true,
+  "alpha": 2.0,
+  "rho": 0.5,
+  "tau": 0.9
+ },
+ {
+  "name": "mp_full_r1_s1_a2.0_p0.7_t0.9",
+  "kind": "mp",
+  "r": 1,
+  "scales": [
+   1.0
+  ],
+  "geometry": true,
+  "alpha": 2.0,
+  "rho": 0.7,
+  "tau": 0.9
+ },
+ {
+  "name": "mp_sym_r1_s1_a1.0_p0.3_t0.6",
+  "kind": "mp",
+  "r": 1,
+  "scales": [
+   1.0
+  ],
+  "geometry": false,
+  "alpha": 1.0,
+  "rho": 0.3,
+  "tau": 0.6
+ },
+ {
+  "name": "mp_sym_r1_s1_a1.0_p0.5_t0.6",
+  "kind": "mp",
+  "r": 1,
+  "scales": [
+   1.0
+  ],
+  "geometry": false,
+  "alpha": 1.0,
+  "rho": 0.5,
+  "tau": 0.6
+ },
+ {
+  "name": "mp_sym_r1_s1_a1.0_p0.7_t0.6",
+  "kind": "mp",
+  "r": 1,
+  "scales": [
+   1.0
+  ],
+  "geometry": false,
+  "alpha": 1.0,
+  "rho": 0.7,
+  "tau": 0.6
+ },
+ {
+  "name": "mp_sym_r1_s1_a1.0_p0.3_t0.8",
+  "kind": "mp",
+  "r": 1,
+  "scales": [
+   1.0
+  ],
+  "geometry": false,
+  "alpha": 1.0,
+  "rho": 0.3,
+  "tau": 0.8
+ },
+ {
+  "name": "mp_sym_r1_s1_a1.0_p0.5_t0.8",
+  "kind": "mp",
+  "r": 1,
+  "scales": [
+   1.0
+  ],
+  "geometry": false,
+  "alpha": 1.0,
+  "rho": 0.5,
+  "tau": 0.8
+ },
+ {
+  "name": "mp_sym_r1_s1_a1.0_p0.7_t0.8",
+  "kind": "mp",
+  "r": 1,
+  "scales": [
+   1.0
+  ],
+  "geometry": false,
+  "alpha": 1.0,
+  "rho": 0.7,
+  "tau": 0.8
+ },
+ {
+  "name": "mp_sym_r1_s1_a1.0_p0.3_t0.9",
+  "kind": "mp",
+  "r": 1,
+  "scales": [
+   1.0
+  ],
+  "geometry": false,
+  "alpha": 1.0,
+  "rho": 0.3,
+  "tau": 0.9
+ },
+ {
+  "name": "mp_sym_r1_s1_a1.0_p0.5_t0.9",
+  "kind": "mp",
+  "r": 1,
+  "scales": [
+   1.0
+  ],
+  "geometry": false,
+  "alpha": 1.0,
+  "rho": 0.5,
+  "tau": 0.9
+ },
+ {
+  "name": "mp_sym_r1_s1_a1.0_p0.7_t0.9",
+  "kind": "mp",
+  "r": 1,
+  "scales": [
+   1.0
+  ],
+  "geometry": false,
+  "alpha": 1.0,
+  "rho": 0.7,
+  "tau": 0.9
+ }
+]

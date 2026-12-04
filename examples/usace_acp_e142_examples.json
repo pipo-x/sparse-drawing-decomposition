@@ -1,0 +1,10 @@
+{
+  "sheet": "usace_acp_e142_control_diagram.png",
+  "note": "One example box per symbol type, [x0, y0, x1, y1] in pixels of the 150 dpi render. Boxed by hand on the first motor group (bottom left of the sheet). The region the figures search is the second group, which these boxes do not touch.",
+  "examples": {
+    "boxed X": [400, 3063, 446, 3094],
+    "motor": [398, 3091, 433, 3126],
+    "note bubble": [437, 3092, 469, 3124]
+  },
+  "region": [1300, 2850, 2100, 3160]
+}
